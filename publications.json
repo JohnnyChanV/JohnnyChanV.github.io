@@ -1,5 +1,12 @@
 [
   {
+    "title": "ORWorkerBench: Benchmarking LLMs from Data to Decisions under Uncertainty",
+    "authors": "<strong>Zhuowei Chen*</strong>, Yinsheng Wang*, Chaithanya Bandi, Julien Yu, Avi Sil, Katrin Kirchhoff",
+    "venue": "ICLR 2027",
+    "type": "conference",
+    "links": []
+  },
+  {
     "title": "Neuron-Aware Active Few-Shot Learning for LLMs.",
     "authors": "<strong>Zhuowei Chen</strong>, Liwei Chen, Christian Schunn, Raquel Coelho, Xiang Lorraine Li<i class=\"far fa-envelope\"></i>",
     "venue": "ACL 2026 Main (Oral)",
